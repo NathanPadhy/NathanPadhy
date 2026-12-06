@@ -12,6 +12,12 @@ I’m an Electrical Engineering student focused on control and robotics.
 - Evaluating trajectory feasibility through robot speed and turn-rate limits, obstacle checks, and an interactive simulation with trajectory playback.
 
 
+#### [Safe VLM-Guided Laboratory Manipulator](https://github.com/NathanPadhy/Safe-VLM-Guided-Labratory_Manipulator)
+
+- Built a closed-loop MuJoCo simulation where Qwen3-VL uses camera images, simulator state, and lab protocols to guide test-tube sorting.
+- Added a pose-based check that pauses sorting for a fallen tube and verifies its placement in a hazard bin before sorting resumes.
+
+
 #### [Robotic Microscopy & Automation for Quantum Materials Research](https://github.com/NathanPadhy/Robotic-Microscopy-Automation)
 
 - Designing robotic arm algorithms and motion planning for automated chip pickup and microscope placement.
