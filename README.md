@@ -41,7 +41,8 @@ I’m an Electrical Engineering student focused on control and robotics.
 ---
 
 **Tools**
-
+- Python
+- Embedded C
 - ROS2
 - MuJoCo
 - Gymnasium RL environment
@@ -50,8 +51,7 @@ I’m an Electrical Engineering student focused on control and robotics.
 - MoveIt 2
 - SLAM Toolbox
 - MATLAB
-- Altera Quartus
-- NI Multisim
+
 
 **Languages**
 
